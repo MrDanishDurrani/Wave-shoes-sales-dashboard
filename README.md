@@ -4,7 +4,7 @@ The Wave Shoes Sales Dashboard is an interactive Business Intelligence project d
 The dashboard provides a comprehensive overview of shoe sales performance, including total revenue, costs, quantities sold, transactions, product performance, and regional profitability.
 The main objective of this project is to transform sales data into meaningful insights through interactive visualizations and filters.
 ## Dashboard Preview
-![Wave Shoes Sales Dashboard](Images/dashboard-preview.png)
+![Wave Shoes Sales Dashboard](dashboard-preview.JPG)
 ## Key Performance Indicators (KPIs)
 The dashboard highlights the following business metrics:
 **Total Sales Amount:** 113.3M
